@@ -11,7 +11,7 @@ A professional real-time air drawing application using hand gestures. Draw, eras
 ### 🖊️ Drawing Modes
 - **Draw Mode**: Raise 1 finger (index) to draw smooth lines
 - **Eraser Mode**: Raise all 5 fingers to erase
-- **Color Selection**: Raise 2 fingers to cycle through colors
+- **Color Selection**: Raise 2 fingers to cycle through colors 
 - **Ready Mode**: Other finger positions for navigation without drawing
 
 ### 🎨 Professional Features
