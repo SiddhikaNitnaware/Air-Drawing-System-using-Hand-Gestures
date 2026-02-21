@@ -73,14 +73,7 @@ python hand_tracking.py
 
 The system includes 10 vibrant colors:
 - Blue (Default)
-- Green
-- Red
-- Yellow
-- Orange
-- Purple
-- Cyan
-- Magenta
-- Black
+- black
 - White
 
 ## 🛠️ How It Works
@@ -101,52 +94,6 @@ The system includes 10 vibrant colors:
 ├── README.md           # Documentation
 └── hand_landmarker.task # MediaPipe model (auto-downloaded)
 ```
-
-## 🎯 Use Cases
-
-- **Education**: Virtual teaching and presentations
-- **Art**: Digital air painting and sketching
-- **Presentations**: Interactive whiteboard for meetings
-- **Fun**: Creative expression and entertainment
-- **Accessibility**: Touchless drawing interface
-
-## 🔧 Customization
-
-You can easily customize:
-- Drawing thickness: Modify `draw_thickness` variable
-- Eraser size: Adjust `eraser_thickness` variable
-- Colors: Add/modify colors in the `colors` dictionary
-- Smoothing: Change `smoothing_buffer` maxlen for more/less smoothing
-- Resolution: Adjust `cap.set(3, width)` and `cap.set(4, height)`
-
-## 🐛 Troubleshooting
-
-**Issue**: Lines are jittery
-- Solution: Increase smoothing buffer size or improve lighting
-
-**Issue**: Hand not detected
-- Solution: Ensure good lighting and clear hand visibility
-
-**Issue**: Drawing between letters
-- Solution: Lift your finger completely or switch to ready mode (3-4 fingers)
-
-**Issue**: Webcam not found
-- Solution: Check camera permissions and connections
-
-## 🚀 Future Enhancements
-
-- [ ] Shape recognition (circles, squares, triangles)
-- [ ] Undo/Redo functionality
-- [ ] Multiple brush styles
-- [ ] Background templates
-- [ ] Two-hand support for advanced gestures
-- [ ] Recording and playback
-- [ ] Text recognition
-
-## 📝 License
-
-MIT License - Feel free to use and modify!
-
 ## 🙏 Acknowledgments
 
 - [MediaPipe](https://developers.google.com/mediapipe) by Google - Hand tracking technology
@@ -157,11 +104,3 @@ MIT License - Feel free to use and modify!
 
 **Siddhika Nitnaware**
 - GitHub: [@SiddhikaNitnaware](https://github.com/SiddhikaNitnaware)
-
-## ⭐ Show Your Support
-
-Give a ⭐️ if you like this project!
-
----
-
-Made with ❤️ and Python
